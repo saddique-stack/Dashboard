@@ -1,0 +1,293 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Navbar</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- bootsrap CSS 2 -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #4285f4;">
+  <div class="container-fluid">
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <i class="bi bi-triangle-fill me-2"></i> Material Able
+    </a>
+
+    <!-- Left icons -->
+    <div class="d-flex align-items-center">
+      <button class="btn btn-link text-white me-3"><i class="bi bi-list"></i></button>
+      <button class="btn btn-link text-white me-3"><i class="bi bi-arrows-fullscreen"></i></button>
+    </div>
+
+    <!-- Right side -->
+    <div class="d-flex align-items-center ms-auto">
+      <!-- Notification -->
+      <button class="btn btn-link text-white position-relative me-3">
+        <i class="bi bi-bell"></i>
+        <span class="position-absolute top-0 start-100 translate-middle p-1 bg-danger border border-light rounded-circle"></span>
+      </button>
+
+      <!-- User Dropdown -->
+      <div class="dropdown">
+        <a class="d-flex align-items-center text-white text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <img src="./1000469069.jpg" alt="profile" width="30" height="30" class="rounded-circle me-2">
+          Saddique
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><a class="dropdown-item" href="#">Profile</a></li>
+          <li><a class="dropdown-item" href="#">Settings</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item" href="#">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav> <br>
+
+ <div class="container-fluid bg-primary text-white py-2">
+  <div class="row align-items-center">
+    
+    <!-- Left: Profile -->
+    <div class="col-md-2 text-center">
+      <img src="./1000469069.jpg" alt="profile" width="60" height="60" class="rounded-circle mb-2">
+      <div>Saddique</div>
+
+    </div>
+
+    <!-- Middle: Dashboard + Subtitle -->
+    <div class="col-md-8">
+      <h4 class="mb-0 fw-bold">Dashboard</h4>
+      <p class="mb-0">Welcome to Material Able</p>
+    </div>
+
+    <!-- Right: Breadcrumb -->
+    <div class="col-md-2 text-end">
+      <small><i class="bi bi-house-door-fill me-1"></i> Dashboard</small>
+    </div>
+
+  </div>
+</div>
+
+ 
+
+
+
+ 
+<body class="bg-light">
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- Sidebar -->
+    <nav class="col-md-2 bg-white shadow-sm min-vh-100 p-3">
+
+
+      <input type="text" class="form-control mb-3" placeholder="Search Friend">
+
+      <h6 class="text-uppercase text-muted">Navigation</h6>
+      <ul class="nav flex-column mb-3">
+        <li class="nav-item">
+          <a href="#" class="nav-link active bg-primary text-white rounded">
+            <i class="bi bi-speedometer2 me-2"></i> Dashboard
+          </a>
+        </li>
+      </ul>
+
+      <h6 class="text-uppercase text-muted">UI Element</h6>
+      <ul class="nav flex-column mb-3">
+        <li class="nav-item"><a href="#" class="nav-link">Basic</a></li>
+      </ul>
+
+      <h6 class="text-uppercase text-muted">Forms</h6>
+      <ul class="nav flex-column mb-3">
+        <li class="nav-item"><a href="#" class="nav-link">Form</a></li>
+      </ul>
+
+      <h6 class="text-uppercase text-muted">Tables</h6>
+      <ul class="nav flex-column mb-3">
+        <li class="nav-item"><a href="#" class="nav-link">Table</a></li>
+      </ul>
+
+      <h6 class="text-uppercase text-muted">Charts And Maps</h6>
+      <ul class="nav flex-column">
+        <li class="nav-item"><a href="#" class="nav-link">Charts</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Maps</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="col-md-10 p-4">
+
+      <!-- Top Stat Boxes -->
+      <div class="row g-3">
+        <div class="col-md-2 col-6">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-person fs-3 text-primary"></i>
+              <h6 class="mt-2">10K</h6>
+              <small class="text-muted">Visitors</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-volume-up-fill fs-3 text-success"></i>
+              <h6 class="mt-2">100%</h6>
+              <small class="text-muted">Volume</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-file-earmark-text fs-3 text-danger"></i>
+              <h6 class="mt-2">2000+</h6>
+              <small class="text-muted">Files</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <i class="bi bi-envelope fs-3 text-info"></i>
+              <h6 class="mt-2">120</h6>
+              <small class="text-muted">Mails</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="card text-center shadow-sm bg-success text-white">
+            <div class="card-body">
+              <i class="bi bi-star fs-3"></i>
+              <h6 class="mt-2">4000+</h6>
+              <small>Ratings</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="card text-center shadow-sm bg-primary text-white">
+            <div class="card-body">
+              <i class="bi bi-trophy fs-3"></i>
+              <h6 class="mt-2">17</h6>
+              <small>Achievements</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Member's performance + Right Stats -->
+      <div class="row g-3 mt-4">
+        <!-- Member Performance -->
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <div class="card-header fw-bold bg-white">Member's performance</div>
+            <div class="list-group list-group-flush">
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center">
+                  <img src="" class="rounded-circle me-3" alt="User">
+                  <div>
+                    <h6 class="mb-0">Shirley Hoe</h6>
+                    <small class="text-muted">Sales executive , NY</small>
+                  </div>
+                </div>
+                <h6 class="mb-0">$78.001 <i class="bi bi-caret-down-fill text-danger"></i></h6>
+              </div>
+
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center">
+                  <img src="https://via.placeholder.com/40" class="rounded-circle me-3" alt="User">
+                  <div>
+                    <h6 class="mb-0">James Alexander</h6>
+                    <small class="text-muted">Sales executive , EL</small>
+                  </div>
+                </div>
+                <h6 class="mb-0">$89.051 <i class="bi bi-caret-up-fill text-success"></i></h6>
+              </div>
+
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center">
+                  <img src="https://via.placeholder.com/40" class="rounded-circle me-3" alt="User">
+                  <div>
+                    <h6 class="mb-0">Nick Xander</h6>
+                    <small class="text-muted">Sales executive , EL</small>
+                  </div>
+                </div>
+                <h6 class="mb-0">$85.320 <i class="bi bi-caret-down-fill text-danger"></i></h6>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Small Cards -->
+        <div class="col-md-6">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="card shadow-sm text-center p-3">
+                <h6>Total Subscription</h6>
+                <h4 class="text-danger">7652</h4>
+                <small class="text-muted">48% From Last 24 Hours</small>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card shadow-sm text-center p-3">
+                <h6>Order Status</h6>
+                <h4 class="text-success">6325</h4>
+                <small class="text-muted">36% From Last 6 Months</small>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card shadow-sm text-center p-3 bg-danger text-white">
+                <h6>Total Comment</h6>
+                <h4>489</h4>
+                <small>15%</small>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card shadow-sm text-center p-3 bg-success text-white">
+                <h6>Income Status</h6>
+                <h4>$5782</h4>
+                <small>20%</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+ 
+
+
+
+
+
+
+<!-- bootsrap js 2 -->
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
